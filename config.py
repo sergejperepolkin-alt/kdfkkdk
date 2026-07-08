@@ -9,6 +9,9 @@ class Cfg(BaseSettings):
     CHANNEL_LINK: str
     VIPLATA_ID: int
 
+    REF_REWARD: float = 2.00
+    SUBMIT_REWARD: float = 10.00
+
 
 
     PG_HOST: str = "localhost"
